@@ -1,2 +1,4 @@
 # DAT-430-Leveraging-Data-Analysis-for-Organizational-Results
 Leveraging Data Analysis for Organizational Results
+
+This course gave me the knowledge of Python, including libraries such as Pandas, predictive modeling, and data visualization to solve real-world problems and communicate data-driven recommendations to business stakeholders. Developing skills in data processing through Exploratory Data Analysis (EDA), merging datasets with Python, and applying data cleaning techniques to ensure data integrity. I also learned predictive modeling concepts, such as Logistic Regression, to forecast outcomes like employee attrition or job satisfaction. In addition, I practiced translating and presenting technical findings using tools such as Tableau and Excel to help stakeholders make actionable decisions.
